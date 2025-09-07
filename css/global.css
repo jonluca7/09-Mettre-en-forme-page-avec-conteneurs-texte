@@ -1,0 +1,148 @@
+
+
+/* Palette de couleur du plus clair au plus foncé
+--------------------------------------------------------------------------
+      
+       #FFFAF4 - rgb(255, 250, 244) - rgba(255, 250, 244, 1)
+       #FFF6EA - rgb(255, 246, 234) - rgba(255, 246, 234, 1)
+ANTIQUEWHITE - #FAEBD7 - rgb(250, 235, 215) - rgba(250, 235, 215, 1)
+       #E1CCB1 - rgb(225, 204, 177) - rgba(225, 204, 177, 1)
+       #C2AA88 - rgb(194, 170, 136) - rgba(194, 170, 136, 1)
+
+
+--------------------------------------------------------------------------
+
+
+       #F9FBF0 - rgb(249, 251, 240) - rgba(249, 251, 240, 1)
+       #F5F8E4 - rgb(245, 248, 228) - rgba(245, 248, 228, 1)
+TON VERT - #ECF1D0 - rgb(236, 241, 208) - rgba(236, 241, 208, 1)
+       #D1D9AB - rgb(209, 217, 171) - rgba(209, 217, 171, 1)
+       #B2BC84 - rgb(178, 188, 132) - rgba(178, 188, 132, 1)
+
+
+--------------------------------------------------------------------------
+
+
+       #D2C9D2 - rgb(210, 201, 210) - rgba(210, 201, 210, 1)
+       #BCACBC - rgb(188, 172, 188) - rgba(188, 172, 188, 1)
+TON VIOLET - #A28CA2 - rgb(162, 140, 162) - rgba(162, 140, 162, 1)
+       #927392 - rgb(146, 115, 146) - rgba(146, 115, 146, 1)
+       #7E597E - rgb(126,89, 126) - rgba(126,89, 126, 1)
+
+
+--------------------------------------------------------------------------
+
+
+       #C9CED1 - rgb(201, 206, 209) - rgba(201, 206, 209, 1)
+       #ACB4BB - rgb(172, 180, 187) - rgba(172, 180, 187, 1)
+TON BLEU - #8C98A1 - rgb(140, 152, 161) - rgba(140, 152, 161, 1)
+       #748490 - rgb(116, 132, 144) - rgba(116, 132, 144, 1)
+       #5A6E7D - rgb(90, 110, 125) - rgba(90, 110, 125, 1)
+
+
+--------------------------------------------------------------------------
+
+
+*/
+
+
+/* Début mise en forme général de mon site */
+
+body{
+       font-family: Verdana, Geneva, Tahoma, sans-serif;
+       font-size: 16px;
+       background-color: #FAEBD7;
+       color: #748490 ;
+       font-weight: normal;
+       font-style: normal;
+       font-stretch: normal;
+       margin: 0;
+}
+
+/* Fin mise en forme général de mon site */
+
+
+/* Début mise en forme contenu-page */
+
+main{
+       border:10px double #927392;
+       border-radius: 10px;
+       padding: 10px;
+       width: 800px;
+       margin: 20px auto;
+
+}
+
+/* Fin mise en forme contenu-page */
+
+
+/* Début mise en forme titre h1 */
+
+main h1{
+     text-transform: uppercase;
+     color:#927392;
+     letter-spacing: 5px;
+     text-shadow: 1px 1px 5px white, 5px 5px 0.2em #4C7D68, -5px -5px 0em #93ABA1 ;
+     text-align: center;
+
+}
+
+/* Fin mise en forme titre h1 */
+
+
+/* Début mise en forme address */
+
+address{display:inline;}
+
+/* Fin mise en forme address */
+
+
+/* Début mise en forme biographie */
+
+.biographie{ column-count: 3;}
+
+/* Fin mise en forme biographie */
+
+
+/* Début mise en forme oeuvres */
+
+.oeuvres{ column-count: 4;}
+
+/* Fin mise en forme oeuvres */
+
+
+/* Début mise en forme biographie, oeuvres */
+
+.biographie, .oeuvres{
+       text-align: left;
+       column-rule: 2px solid #927392;
+       margin-bottom: 10px;
+       column-gap: 25px;
+       
+}
+
+/* Fin mise en forme biographie, oeuvres */
+
+
+/* Début mise en forme h2 */
+
+.biographie > h2, .oeuvres > h2{
+       border-bottom: 2px solid #927392;
+       column-span:all;       
+      
+}
+
+/* Fin mise en forme h2 */
+
+
+/* Début mise en forme cite */
+
+.biographie  cite, .oeuvres cite{
+     display: block;
+     border-bottom: 1px solid #927392;
+     margin-bottom: 8px;
+    
+      
+}
+
+/* Fin mise en forme oeuvres */
